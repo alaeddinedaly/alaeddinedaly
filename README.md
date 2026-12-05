@@ -1,13 +1,13 @@
 ```
                                           alaeddinedaly@github ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ::::::::::::::----=++==-=-::------------  Location:......Tunis, Tunisia
-::::::::::=+*%@@@#@@@@@@#%=-------------  Uptime:........1 years, 11 months, 28 days
+::::::::::=+*%@@@#@@@@@@#%=-------------  Uptime:........1 years, 11 months, 29 days
 ::::::::-+%#@@@@@@@@@@@@@@@#+----------=  Status:........Full-Stack Developer & AI Enthusiast
 .::::::=%##@@@@@@@@@@@@@@@@@@*--------==  Company:.......Independent Developer
 ...:::-%#@@@@##%%###@@@@@@@@@@%=----====  Shell:.........Bash, Zsh, PowerShell
 ....::+%@%+=-----===++*%%#@@@@@@+--===-   IDE:...........VSCode, IntelliJ IDEA, PyCharm
 ....:=#@=.::-----=====++*%#@@@@@@===-.  
-....=#@+.::--------=====++*%@@@@@#=:      Languages:.....Python, TypeScript, HTML, Kotlin
+....=#@+.::--------=====++*%@@@@@#=:      Languages:.....Python, TypeScript, Kotlin, HTML
 ....*@%:.:::::-=======++++++**#@@@.    :  Frontend:......React, TypeScript, Tailwind CSS, Next.js
 ...:%%+...:-*#@%+===*#@@@@#%*+%@@@   .--  Backend:.......Spring Boot, Node.js, Express, Python
 :.::+%*:.=#@@@#%*=-+%%##%%###**@@@   .::  Database:......PostgreSQL, MongoDB, MySQL, Redis
@@ -35,13 +35,13 @@
                                           Portfolio:.....aladin-daly-dev.vercel.app
 
                                           ━━ GitHub Stats ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-                                          Repositories:..21 {Contributed: 21} | Stars: 0
-                                          Commits:.......~525 (estimated) | Followers: 5
+                                          Repositories:..22 {Contributed: 22} | Stars: 0
+                                          Commits:.......~550 (estimated) | Followers: 5
                                           Forks:.........0 | Following: 6
-                                          Total Lines:...+3,150 / -1,050
+                                          Total Lines:...+3,300 / -1,100
                                           Streak:........Building daily!
 
-                                          Last updated: December 04, 2026 at 11:56 UTC
+                                          Last updated: December 05, 2026 at 05:02 UTC
 ```
 
 ---

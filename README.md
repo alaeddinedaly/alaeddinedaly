@@ -1,7 +1,7 @@
 ```
                                           alaeddinedaly@github ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ::::::::::::::----=++==-=-::------------  Location:......Tunis, Tunisia
-::::::::::=+*%@@@#@@@@@@#%=-------------  Uptime:........1 years, 12 months, 4 days
+::::::::::=+*%@@@#@@@@@@#%=-------------  Uptime:........2 years, 0 months, 0 days
 ::::::::-+%#@@@@@@@@@@@@@@@#+----------=  Status:........Full-Stack Developer & AI Enthusiast
 .::::::=%##@@@@@@@@@@@@@@@@@@*--------==  Company:.......Independent Developer
 ...:::-%#@@@@##%%###@@@@@@@@@@%=----====  Shell:.........Bash, Zsh, PowerShell
@@ -35,13 +35,13 @@
                                           Portfolio:.....aladin-daly-dev.vercel.app
 
                                           ━━ GitHub Stats ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-                                          Repositories:..24 {Contributed: 24} | Stars: 0
-                                          Commits:.......~600 (estimated) | Followers: 5
+                                          Repositories:..26 {Contributed: 26} | Stars: 0
+                                          Commits:.......~650 (estimated) | Followers: 5
                                           Forks:.........0 | Following: 6
-                                          Total Lines:...+3,600 / -1,200
+                                          Total Lines:...+3,900 / -1,300
                                           Streak:........Building daily!
 
-                                          Last updated: December 10, 2026 at 11:56 UTC
+                                          Last updated: December 11, 2026 at 12:40 UTC
 ```
 
 ---

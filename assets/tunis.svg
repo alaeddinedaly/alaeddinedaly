@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 410" width="1200" height="410" xmlns:xlink="http://www.w3.org/1999/xlink">
+<title>AlaEddine Daly — Full-stack developer in Tunis, Tunisia</title>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1">
+    <stop stop-color="#100f3e"/><stop offset=".4" stop-color="#463389"/>
+    <stop offset=".72" stop-color="#e466a1"/><stop offset="1" stop-color="#ffd294"/>
+  </linearGradient>
+  <linearGradient id="water" x2="0" y2="1">
+    <stop stop-color="#9566c9"/><stop offset=".45" stop-color="#4144a0"/><stop offset="1" stop-color="#121748"/>
+  </linearGradient>
+  <linearGradient id="shadow">
+    <stop stop-color="#080f30"/><stop offset=".26" stop-color="#101440"/><stop offset=".36" stop-color="#101440" stop-opacity=".94"/>
+    <stop offset=".66" stop-color="#171346" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0" y2="1">
+    <stop stop-color="#fff4b5"/><stop offset="1" stop-color="#ff8784"/>
+  </linearGradient>
+  <radialGradient id="halo">
+    <stop stop-color="#ff9978" stop-opacity=".8"/><stop offset="1" stop-color="#ff727c" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tail"><stop stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <clipPath id="frame"><rect width="1200" height="410" rx="24"/></clipPath>
+  <path id="star" d="M0-7Q0 0 6 0Q0 0 0 7Q0 0-6 0Q0 0 0-7" fill="#fcf6ff"/>
+  <g id="stars" fill="#d3ddff">
+    <circle cx="0" cy="0" r="1.3"/><circle cx="88" cy="18" r="1"/><circle cx="45" cy="65" r=".85"/>
+    <circle cx="182" cy="32" r="1.5"/><circle cx="235" cy="85" r=".9"/><circle cx="280" cy="10" r=".85"/>
+    <circle cx="140" cy="95" r=".8"/><circle cx="20" cy="104" r="1.4"/><circle cx="332" cy="71" r="1"/>
+  </g>
+  <g id="house">
+    <path fill="#c6c8ff" d="M0 0h65v72H0z"/><path fill="#6961b8" d="M65 0l22 8v64H65z"/>
+    <path fill="#fff1da" d="M-2-4h69v6H-2z"/><path fill="#383c9b" d="M7 9h9v14H7zm19 0h9v14h-9zm22 0h9v14h-9z"/>
+    <path fill="#2859bf" d="M22 70V48a10 10 0 0 1 20 0v22"/>
+    <path fill="#ffcc93" class="lit" d="M7 9h9v14H7z"/>
+  </g>
+  <g id="palm" fill="#111742">
+    <path d="M-5 105Q-7 44 0 0L4 0Q0 62 6 105Z"/>
+    <path id="leaf" d="M0 0Q-33-29-60 7L-44 0l-3 6 13-9-1 5 10-7 1 3Q-12-5 0 0"/>
+    <use xlink:href="#leaf" transform="scale(-1 1) rotate(-28)"/>
+    <use xlink:href="#leaf" transform="rotate(39) scale(.85)"/>
+    <use xlink:href="#leaf" transform="rotate(75) scale(.68)"/>
+    <use xlink:href="#leaf" transform="scale(-1 1) rotate(24)"/>
+    <use xlink:href="#leaf" transform="rotate(-46) scale(.8)"/>
+    <use xlink:href="#leaf" transform="scale(-1 1) rotate(64) scale(.76)"/>
+  </g>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .spark,.lit {animation:glow 3s ease-in-out infinite alternate}
+      .late {animation-delay:-2s}
+      .sail {animation:sail 7s ease-in-out infinite alternate}
+      .glint {animation:glint 3s ease-in-out infinite alternate}
+      .meteor {animation:meteor 8s linear infinite}
+      .birds {animation:fly 12s ease-in-out infinite alternate}
+    }
+    @keyframes glow {from{opacity:.24}to{opacity:1}}
+    @keyframes sail {from{transform:translate(-13px,2px)}to{transform:translate(15px,-2px)}}
+    @keyframes glint {from{transform:translateX(-13px);opacity:.5}to{transform:translateX(15px);opacity:1}}
+    @keyframes meteor {0%{opacity:0;transform:translate(0,0)}5%{opacity:1}16%,100%{opacity:0;transform:translate(-295px,103px)}}
+    @keyframes fly {to{transform:translate(-60px,10px)}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+  <path fill="url(#sky)" d="M0 0h1200v283H0z"/>
+  <circle cx="828" cy="209" r="245" fill="url(#halo)"/>
+  <use xlink:href="#stars" x="19" y="16"/><use xlink:href="#stars" x="353" y="29"/>
+  <use xlink:href="#stars" x="712" y="7"/><use xlink:href="#stars" x="963" y="31"/>
+  <circle cx="828" cy="209" r="89" fill="url(#sun)"/>
+  <path fill="#ffa2af" opacity=".55" d="M608 183h188l-93 5H570zm258-25h185l-85 3H845zm-142 70h124l-59 4H681zm76 17h148l-58 4H775z"/>
+  <path fill="#925290" d="M320 274L553 198l81 32 29-5 78 35 41 9 54 9 78-17 91-26 195-7v70H320Z"/>
+  <path fill="#4a387e" d="M260 178l200 44 46-10 70 33 51 9 27 12 104 17H260zm594 105 77-32 49-8 220-90v132z"/>
+  <path fill="url(#water)" d="M0 282h1200v128H0z"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#ffb28e" stroke-width="3" d="M783 284h95m-117 6h73m-37 8h65m-46 7h30m-76 10h67m-29 14h36m-73 12h54m-41 19h23"/>
+    <path class="glint" stroke="#ffe5a5" stroke-width="3" d="M819 287h37m-76 6h59m-39 9h40m-13 8h42m-72 10h27m-5 15h38m-59 17h13m29 19h28"/>
+    <path stroke="#ae99fe" opacity=".55" stroke-width="2" d="M450 299h224m-78 15h93m23-9h45m124-16h48m-260 64h92m-254 24h102m-83-39h112m71 49h81m152-88h62m-93 21h91m-130 29h53"/>
+  </g>
+  <g class="sail" fill="#1a2054">
+    <path d="M664 324h66l-11 8h-46zm32-60v56h-30zm4 11 22 44h-22z"/>
+    <path d="M692 278v40h-23z" fill="#ffcfaa"/>
+  </g>
+  <g class="birds" fill="none" stroke="#272053" stroke-width="3" stroke-linecap="round">
+    <path d="M766 171q10-2 17 6 4-9 15-11m-58 24q7-2 12 4 4-6 10-7m43-44q6 0 10 5 3-6 10-8"/>
+  </g>
+  <path fill="#322661" d="M868 330l33-48 41-12 102-76 156-89v305H868z"/>
+  <g fill="#eee3fa">
+    <path d="M1045 214v-93h25v93zm-4-94v-6h33v6zm6-9q10-32 21 0z"/>
+    <path stroke="#ffe5ad" stroke-width="2" d="M1057 101V86"/>
+    <path fill="#4e438f" d="M1063 121h7v83h-7zm-12 8h6v15h-6z"/>
+    <use xlink:href="#house" transform="translate(1074 153) scale(.93)"/>
+    <use xlink:href="#house" transform="translate(1002 182) scale(.8)"/>
+    <use xlink:href="#house" transform="translate(947 235) scale(.7)"/>
+    <use xlink:href="#house" transform="translate(1100 206) scale(1.4)"/>
+    <path fill="#297bc7" d="M1001 231a45 45 0 0 1 90 0z"/>
+    <path fill="#4eb3da" d="M1001 231q0-40 45-45-20 7-20 45z"/>
+    <path fill="#ffe3b3" d="M1045 185v-10h2v10z"/>
+    <use xlink:href="#house" transform="translate(998 232) scale(1.48)"/>
+    <use xlink:href="#house" transform="translate(909 274) scale(.87)"/>
+    <use xlink:href="#house" transform="translate(967 307) scale(1.2)"/>
+  </g>
+  <use xlink:href="#palm" transform="translate(1169 112) scale(1.58) rotate(9)"/>
+  <path fill="#1b1947" d="M700 410l105-18 78-38 30-34 54 4 38 17 42-37 46-5 107-57v168z"/>
+  <use xlink:href="#palm" transform="translate(1103 234) scale(1.32) rotate(-13)"/>
+  <path fill="#090f2b" d="M761 410l166-33 24-18 67 10 58-30 124-33v104z"/>
+  <path fill="url(#shadow)" d="M0 0h1200v410H0z"/>
+  <g class="spark"><use xlink:href="#star" x="562" y="69"/><use xlink:href="#star" x="990" y="92"/></g>
+  <g class="spark late"><use xlink:href="#star" x="687" y="130"/><use xlink:href="#star" x="871" y="37"/></g>
+  <g class="meteor" opacity="0"><path transform="translate(988 15) rotate(161)" d="M0 0l128-1v2z" fill="url(#tail)"/></g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="65" y="97" fill="#76e5ec" font-size="18" font-weight="bold" letter-spacing="4">TUNIS, TUNISIA</text>
+    <text x="60" y="191" fill="#fff9f2" font-size="79" font-weight="bold" letter-spacing="-4">AlaEddine Daly<tspan fill="#ff9a83">.</tspan></text>
+    <text x="65" y="246" fill="#d7dafb" font-size="30">Full-stack developer</text>
+    <text x="65" y="325" fill="#79e2ec" font-family="Consolas,monospace" font-size="21">~/ backend systems + applied AI<tspan class="spark" fill="#ffb58c"> ▌</tspan></text>
+  </g>
+</g>
+</svg>

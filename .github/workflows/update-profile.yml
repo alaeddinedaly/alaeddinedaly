@@ -1,4 +1,7 @@
-name: Update ASCII Profile
+name: Refresh profile footer
+
+permissions:
+  contents: write
 
 on:
   schedule:
@@ -24,11 +27,7 @@ jobs:
         with:
           python-version: '3.11'
       
-      - name: Install dependencies
-        run: |
-          pip install requests
-      
-      - name: Generate ASCII Profile
+      - name: Update public repository count
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

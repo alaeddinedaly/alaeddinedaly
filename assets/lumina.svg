@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="334" viewBox="0 0 440 334">
+<title>Lumina Scholar — AI study assistant</title>
+<defs>
+  <radialGradient id="light" cx=".5" cy=".22" r=".75"><stop stop-color="#b89bff" stop-opacity=".24"/><stop offset="1" stop-color="#b89bff" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="440" height="334" rx="22"/></clipPath>
+  <style>
+    @media (prefers-reduced-motion:no-preference){
+      .spark {animation:shine 2.4s ease-in-out infinite alternate}
+      .pulse {animation:flow 3.2s linear infinite}
+    }
+    @keyframes shine {to{opacity:.55}}
+    @keyframes flow {to{stroke-dashoffset:-715}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="440" height="334" fill="#10132e"/>
+<rect width="440" height="180" fill="url(#light)"/>
+<g fill="none" stroke="#b89bff"><ellipse cx="220" cy="82" rx="142" ry="38" transform="rotate(-14 220 82)" opacity=".5"/>
+<ellipse cx="220" cy="82" rx="142" ry="38" transform="rotate(14 220 82)" opacity=".3"/>
+<g stroke-linejoin="round" stroke-width="3" fill="#292259"><path d="M142 59l78 15 78-15v64l-78 16-78-16z"/>
+<path fill="#7260bc" d="M151 49q38 0 69 24 31-24 69-24v66q-37 0-69 19-31-19-69-19z"/><path stroke="#efeaff" d="M220 74v60M163 66l43 13m-43 4 43 13m-43 4 43 13m28-34 43-13m-43 30 43-13m-43 30 43-13"/></g></g>
+<path class="spark" fill="#fff7cf" d="M220 6q1 28 27 28-26 1-27 28 0-27-27-28 27 0 27-28M320 29l4 10 10 4-10 4-4 10-4-10-10-4 10-4zM113 100l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="26" y="211" font-size="39" font-weight="bold" letter-spacing="-1" fill="white">Lumina Scholar</text>
+<path d="M379 208l26-26m-23 0h23v23" stroke="#b89bff" stroke-width="4" fill="none"/>
+<text x="26" y="253" font-size="28" fill="#e4e4fa">AI study assistant</text>
+<text x="26" y="303" font-size="24" fill="#b89bff">NestJS · Python · Chroma</text>
+</g></g></svg>

@@ -1,4 +1,4 @@
-<img src="assets/terminal.gif" width="100%" alt="AlaEddine Daly · Full-stack developer in Tunis, Tunisia · Backend systems and applied AI">
+<img src="assets/knot.gif" width="100%" alt="AlaEddine Daly · Full-stack developer in Tunis, Tunisia · Animated terminal with a rotating teal and violet knot">
 
 <p align="center">
   <strong><a href="https://aladin-daly-dev.vercel.app">Portfolio ↗</a></strong>

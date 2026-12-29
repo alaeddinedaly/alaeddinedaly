@@ -1,4 +1,4 @@
-<img src="assets/tunis.svg" width="100%" alt="AlaEddine Daly · Full-stack developer in Tunis, Tunisia · Backend systems and applied AI">
+<img src="assets/terminal.gif" width="100%" alt="AlaEddine Daly · Full-stack developer in Tunis, Tunisia · Backend systems and applied AI">
 
 <p align="center">
   <strong><a href="https://aladin-daly-dev.vercel.app">Portfolio ↗</a></strong>
@@ -13,9 +13,9 @@ Hey, I’m **Aladin**. I build backend systems and the interfaces people use to 
 ## Selected projects
 
 <p align="center">
-  <a href="https://github.com/alaeddinedaly/sentinel"><img width="32%" src="assets/sentinel.svg" alt="Sentinel — service monitoring with FastAPI and TimescaleDB"></a>
-  <a href="https://github.com/alaeddinedaly/Lumina-Scholar"><img width="32%" src="assets/lumina.svg" alt="Lumina Scholar — AI study assistant with NestJS, Python and Chroma"></a>
-  <a href="https://github.com/alaeddinedaly/ai-storyboard-generator"><img width="32%" src="assets/storyboard.svg" alt="AI Storyboard — script to storyboard with PyTorch, SDXL and Gradio"></a>
+  <a href="https://github.com/alaeddinedaly/sentinel"><img width="32%" src="assets/sentinel.gif" alt="Sentinel — service monitoring with FastAPI and TimescaleDB"></a>
+  <a href="https://github.com/alaeddinedaly/Lumina-Scholar"><img width="32%" src="assets/lumina.gif" alt="Lumina Scholar — AI study assistant with NestJS, Python and Chroma"></a>
+  <a href="https://github.com/alaeddinedaly/ai-storyboard-generator"><img width="32%" src="assets/storyboard.gif" alt="AI Storyboard — script to storyboard with PyTorch, SDXL and Gradio"></a>
 </p>
 
 - **[Sentinel](https://github.com/alaeddinedaly/sentinel)** checks HTTP endpoints in parallel. You can change a monitor’s schedule while it’s running and look back at uptime and response times.

@@ -35,6 +35,6 @@ Hey, I’m **Aladin**. I build backend systems and the interfaces people use to 
   Arabic &nbsp; · &nbsp; French &nbsp; · &nbsp; English
   <br>
   <!-- stats:start -->
-  <sub><a href="https://github.com/alaeddinedaly?tab=repositories">28 public repositories ↗</a> · On GitHub since 2024</sub>
+  <sub><a href="https://github.com/alaeddinedaly?tab=repositories">29 public repositories ↗</a> · On GitHub since 2024</sub>
   <!-- stats:end -->
 </p>
